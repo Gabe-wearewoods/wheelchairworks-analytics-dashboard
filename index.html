@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Website and Shop Analytics | Wheelchair Works</title>
+  <link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6a0df265e932d6cf068f80e6/6ad680c7e363b9d31cea1792_Group%20302.png">
+  <link rel="preconnect" href="https://script.google.com">
+  <link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:ital,wght@0,400..800;1,700..800&display=swap">
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap">
+      <div class="mast-bar">
+        <img class="mast-logo" src="https://cdn.prod.website-files.com/6a0df265e932d6cf068f80e6/6aa4603e51ffbc9b3b6801b4_Group%20293.svg" alt="Wheelchair Works">
+        <div class="mast-actions">
+          <span class="live" id="live" hidden></span>
+          <button class="btn-pill" type="button" id="printBtn">Save as PDF</button>
+        </div>
+      </div>
+      <p class="mast-kicker">Live dashboard</p>
+      <h1 class="mast-title">Website and shop, <em>at a glance.</em></h1>
+      <p class="mast-lede">Visitors, calls, emails, funding tools, button clicks and online sales in one place. Every number comes straight from Google Analytics and refreshes every hour.</p>
+      <dl class="mast-meta" id="meta"></dl>
+    </div>
+  </header>
+
+  <div class="filters" id="filters" hidden>
+    <div class="wrap filters-inner">
+      <span class="filters-label" id="periodLabel">Period</span>
+      <div class="seg" role="group" aria-labelledby="periodLabel" id="rangeSeg"></div>
+      <span class="filters-note" id="compareNote"></span>
+      <nav class="filters-nav" aria-label="Sections">
+        <a href="#overview">Overview</a><a href="#leads">Leads</a><a href="#tools">Funding tools</a><a href="#buttons">Buttons</a><a href="#shop">Shop</a><a href="#sources">Sources</a><a href="#pages">Pages</a><a href="#audience">Audience</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="app" aria-live="polite">
+    <div class="wrap state" id="state">
+      <p class="state-text"><span class="spinner" aria-hidden="true"></span>Loading the latest data</p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <img src="https://cdn.prod.website-files.com/6a0df265e932d6cf068f80e6/6ad6644b9d88107e98b39209_WW%20Wordmark.svg" alt="" aria-hidden="true">
+      <p>Prepared by Woods for Wheelchair Works. Values come directly from Google Analytics for the website and the online shop, and refresh every hour.</p>
+    </div>
+  </footer>
+
+  <script src="config.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
