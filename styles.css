@@ -310,6 +310,10 @@ details.method[open] summary::after { content: "\2212"; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1360px) { .filters-nav { display: none; } }
+@media (max-width: 1000px) {
+  .mast-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+  .mast-meta div, .mast-meta div + div { padding: 14px 0 0; margin-right: 0; border-left: 0; }
+}
 @media (max-width: 1080px) {
   .grid-kpi-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -331,8 +335,6 @@ details.method[open] summary::after { content: "\2212"; }
   .mast { padding-bottom: 44px; }
   .mast-kicker { margin-top: 48px; }
   .mast-lede { font-size: 16px; }
-  .mast-meta { display: grid; grid-template-columns: 1fr 1fr; }
-  .mast-meta div, .mast-meta div + div { padding: 14px 12px 0 0; margin-right: 0; border-left: 0; }
   .grid-kpi-4.grid-forms { grid-template-columns: minmax(0, 1fr); }
   .card { padding: 20px; }
   .grid-kpi-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
